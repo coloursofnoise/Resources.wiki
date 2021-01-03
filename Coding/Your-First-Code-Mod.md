@@ -61,7 +61,7 @@ After the update has finished, make sure to reinstall Everest.
 
 The dialog should look like this:
 
-![1-newproj](https://user-images.githubusercontent.com/1200380/55094149-1a7a3f80-50b6-11e9-89bc-939573f4b578.png)
+![1-newproj](/resources/VS/new-project.png)
 
 - Create a new `everest.yaml` text file with the following content:
 
@@ -89,7 +89,7 @@ For more info about the mod structure, the `everest.yaml` format, how to add ext
 
 - Right-click your project's "References" and select "Add Reference...", then "Browse..." into your Celeste installation directory and setup your references like on the following screenshot (add the relevant references and remove extra ones that got added automatically):
 
-![2-refs](https://user-images.githubusercontent.com/1200380/55094153-1bab6c80-50b6-11e9-8135-2d484d589ab4.png)
+![2-refs](/resources/VS/references.png)
 
 You'll find most of those references as dlls in your Celeste installation directory. "Celeste" is Celeste.exe itself.
 

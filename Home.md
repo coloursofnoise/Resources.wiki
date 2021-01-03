@@ -11,7 +11,7 @@ Make sure to follow the **pages list on the right side**, or the general FAQ bel
 ## [[Mapmaking: Entity and Trigger Documentation]]
 
 ## Tutorials
-- [How do I package my maps?](/General/Mod-Structure)
+- [How do I package my maps?](Mod-Structure)
 - [How do I modify the game's code?](Your-First-Code-Mod)
 - [How do I install mods on PC?](https://everestapi.github.io/#installing-everest)
 - [[How do I make maps on PC?]]

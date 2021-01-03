@@ -385,7 +385,7 @@ IL_00c2: [...]
 ```
 
 [You can find a list of all existing instructions here.](https://en.wikipedia.org/wiki/List_of_CIL_instructions)  
-A reference for what Operand type corresponds to each OpCode can be downloaded [here](https://github.com/EverestAPI/Resources/files/4774310/MonoCecilOpCodes.txt),
+A reference for what Operand type corresponds to each OpCode can be downloaded [[here|/resources/MonoCecilOpCodes.txt]], [[here|:File:/resources/MonoCecilOpCodes.txt]], [[here|:Media:/resources/MonoCecilOpCodes.txt]]
 as described [here](https://stackoverflow.com/a/7215711)
 
 In ILSpy and dnSpy, you can view the IL code by using this combo box on the top-left:

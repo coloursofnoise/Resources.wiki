@@ -3,7 +3,7 @@
 ---
 
 ### [Discord](https://discord.gg/6qjaePQ)
-[![https://discord.gg/6qjaePQ](/resources/discord-invite.png)](https://discord.gg/6qjaePQ)
+[[/resources/discord-invite.png|https://discord.gg/6qjaePQ|link=http:////discord.gg/6qjaePQ]]
 
 ## Modding
 

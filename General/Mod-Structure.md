@@ -48,9 +48,13 @@ To do that:
 yournickname_campaignname= Your Campaign Name
 yournickname_campaignname_1_yourmap= Your Map Name
 ```
-Now, your map should show up in-game in its own category, and have the name you defined in your English.txt. If this doesn't work, double-check the file isn't actually called English.txt.txt. For this, check this box to see the actual file name:
+Now, your map should show up in-game in its own category, and have the name you defined in your English.txt. If this doesn't work, double-check the file isn't actually called English.txt.txt. For this, check this box to see the actual file name on Windows 10:
 
-![hide file extensions](https://cdn.discordapp.com/attachments/445236692136230943/709705613692895302/windows_10_file_name_extensions_checkbox.png)
+![hide file extensions on windows 10](https://cdn.discordapp.com/attachments/445236692136230943/709705613692895302/windows_10_file_name_extensions_checkbox.png)
+
+And on Windows 11, press this button to see the actual file name:
+
+![hide file extensions on windows 11](https://cdn.discordapp.com/attachments/1017498529960296588/1143604566349324328/image.png)
 
 - create an [everest.yaml](everest.yaml-Setup) file at `Mods/yourmodname/everest.yaml`. Here is how it should look like:
 ```yaml
